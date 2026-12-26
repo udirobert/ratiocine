@@ -1,7 +1,6 @@
 # Model competitions beyond IOL-AI — Delta League & LTB leaderboard
 
-Written 2026-11-23, during the RTX6000 grant-window review.
-Status: **tracked — nothing submitted.**
+Status (2026-12-26): s3lite and soup2 hold ranks 2 and 3 on the Qwen3.5-0.8B board (s3lite 54.90% / soup2 54.80% private test). Rank 1 is LocktheBow's "Sphere-denoised tool boundaries" at 55.50%, verified 2026-12-21.
 
 ## Delta League — https://deltaleague.ai
 
@@ -186,10 +185,10 @@ verification.
 
 Box terminated after ~5.7h (~$15.69). Grant spend to date ≈ $21, ~$29 left.
 
-**s3lite verified: new rank 1** — test **54.90** / val 48.5. Our entries hold
-ranks 1 and 2 (soup2: 54.80 / 49.59). The three-family blend at 0.2 weight
-beat the two-family 50/50 — more ingredient diversity wins *on test*, while
-soup2 still holds the best *validation* on the board among soups.
+**s3lite verified: new rank 1 (at the time)** — test **54.90** / val 48.5. Our
+entries then held ranks 1 and 2 (soup2: 54.80 / 49.59). The three-family blend
+at 0.2 weight beat the two-family 50/50 — more ingredient diversity wins *on
+test*, while soup2 still holds the best *validation* on the board among soups.
 
 ### Delta-graph mining (2026-11-24)
 

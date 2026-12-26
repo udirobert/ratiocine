@@ -4,7 +4,7 @@
 
 ![ratiocine](docs/articles/assets/cover-crane-brand.png)
 
-**Latest: rank 1 and rank 2 on the [Delta League](https://deltaleague.ai) qwen35-08b-v1 weight-editing leaderboard** — zero training, ~$25 of compute. Writeup: [Rank 1 on a model-editing leaderboard with $25 and zero training](https://dev.to/papajams/rank-1-on-a-model-editing-leaderboard-with-25-and-zero-training-4el2). The delta-graph we mined from the board (per-tensor recipe forensics on 11 checkpoints) is open at [`data/delta/delta-graph.json`](data/delta/delta-graph.json); the full method is in [`docs/model-competitions.md`](docs/model-competitions.md).
+**Latest: ranks 2 and 3 on the [Delta League](https://deltaleague.ai) qwen35-08b-v1 weight-editing leaderboard** (s3lite 54.90% and soup2 54.80% private test; rank 1 is 55.50%, verified 2026-12-21) — zero training, ~$25 of compute. Writeup: [Rank 1 on a model-editing leaderboard with $25 and zero training](https://dev.to/papajams/rank-1-on-a-model-editing-leaderboard-with-25-and-zero-training-4el2). The delta-graph we mined from the board (per-tensor recipe forensics on 11 checkpoints) is open at [`data/delta/delta-graph.json`](data/delta/delta-graph.json); the full method is in [`docs/model-competitions.md`](docs/model-competitions.md).
 
 An AI that solves International Linguistics Olympiad (IOL) problems — deducing
 grammar, vocabulary, and structure from a handful of examples in unfamiliar

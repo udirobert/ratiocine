@@ -385,7 +385,7 @@ const Home = () => {
                       Since then · Delta League qwen35-08b-v1
                     </p>
                     <p className="mt-1 text-xl font-bold text-emerald-300">
-                      Rank 1 &amp; 2 — zero training
+                      Rank 2 &amp; 3 — zero training
                     </p>
                   </div>
                   <p className="font-mono text-xs text-white/55">
