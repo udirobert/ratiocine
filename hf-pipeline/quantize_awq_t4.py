@@ -7,7 +7,7 @@ not all at once. This should fit on T4 22GB even for 14B model.
 
 import modal
 
-PROJECT_ROOT = "/Users/udingethe/Dev/ratiocine"
+PROJECT_ROOT = "/Users/udingethe/Dev/research/ratiocine"
 
 image = modal.Image.from_registry(
     "nvidia/cuda:12.4.0-devel-ubuntu22.04",

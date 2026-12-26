@@ -12,7 +12,7 @@ The 14B-AWQ model is ~8.5GB (4-bit quantized). It fits on T4 16GB.
 
 import modal
 
-PROJECT_ROOT = "/Users/udingethe/Dev/ratiocine"
+PROJECT_ROOT = "/Users/udingethe/Dev/research/ratiocine"
 
 image = (
     modal.Image.from_registry(

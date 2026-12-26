@@ -48,7 +48,7 @@ re-grade every reported number without any API access.
 EOF
 
 cd "$STAGE"
-zip -qr "/Users/udingethe/Dev/ratiocine/$ZIP" .
+zip -qr "/Users/udingethe/Dev/research/ratiocine/$ZIP" .
 cd - >/dev/null
 echo "wrote $ZIP"
 unzip -l "$ZIP" | tail -3

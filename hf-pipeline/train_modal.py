@@ -16,7 +16,7 @@ Cost estimate (A100 80GB at $2.50/hr):
 
 import modal
 
-PROJECT_ROOT = "/Users/udingethe/Dev/ratiocine"
+PROJECT_ROOT = "/Users/udingethe/Dev/research/ratiocine"
 
 # --- Modal setup ---
 

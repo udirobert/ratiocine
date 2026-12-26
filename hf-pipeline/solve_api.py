@@ -23,7 +23,7 @@ import sys
 import time
 import uuid
 
-PROJECT_ROOT = "/Users/udingethe/Dev/ratiocine"
+PROJECT_ROOT = "/Users/udingethe/Dev/research/ratiocine"
 MODEL_ID = os.environ.get("RATION_MODEL_ID", "Papajams/ratiocine")
 JOB_TTL_S = 3600  # purge jobs older than 1h
 

@@ -10,7 +10,7 @@ Usage:
 
 import modal
 
-PROJECT_ROOT = "/Users/udingethe/Dev/ratiocine"
+PROJECT_ROOT = "/Users/udingethe/Dev/research/ratiocine"
 
 image = modal.Image.from_registry(
     "nvidia/cuda:12.4.0-devel-ubuntu22.04",

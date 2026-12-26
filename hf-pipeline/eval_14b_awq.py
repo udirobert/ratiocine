@@ -12,7 +12,7 @@ Usage:
 
 import modal
 
-PROJECT_ROOT = "/Users/udingethe/Dev/ratiocine"
+PROJECT_ROOT = "/Users/udingethe/Dev/research/ratiocine"
 
 image = (
     modal.Image.from_registry(
